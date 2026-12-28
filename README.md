@@ -8,8 +8,8 @@ Through this analysis, we will answer these questions :
 - What is the relationship between sales, quantities sold and the number of orders ?
 - Which countries, product categories and brands generate the most revenue ?
 - Who are the most valuable customers ?
-- How do sales evolve over time?
-- How do sales performance and revenue differ between online and physical stores?
+- How do sales evolve over time ?
+- How do sales performance and revenue differ between online and physical stores ?
 
 ## Tools used
 Microsoft Power BI  
