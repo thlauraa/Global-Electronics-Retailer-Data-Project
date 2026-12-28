@@ -18,7 +18,8 @@ SQLite
 
 ## Data sources
 **Source** : Maven Analytics  
-**License** : Public Domain  
+**Dataset** : Global Electronics Retailer  
+**License** : Public Domain  
 **Content** : 6 tables including data dictionary, customers, products, sales, stores and exchange rates
 
 ## Project structure
