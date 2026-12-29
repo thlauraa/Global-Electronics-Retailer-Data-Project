@@ -8,4 +8,4 @@ This file contains resources related to data visualization, interactive dashboar
 - **Product analysis** : Performance analysis by product, category and brand
 - **Customer analysis** : Customer segmentation, purchasing behavior and revenue contribution
 - **Key Performance Indicators (KPIs)** : Tracking of revenue, quantities sold, number of orders and average basket value
-- **DAX measures** : Calculations and indicators used to support business analysis
+- **DAX measures** : Creation of several measures, calculate column and customer segmentation using DAX functions
