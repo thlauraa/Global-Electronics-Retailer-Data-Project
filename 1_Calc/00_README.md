@@ -3,6 +3,6 @@ This file contains various resources on data analysis, data cleaning, data visua
 
 ## Features and functions used
 - Formatting
-- Pivot Tables and Pivot Charts
-- Advanced Formulas (VLOOKUP, TEXT, COUNTBLANK)
-- Dashboard and Filters
+- Pivot tables and pivot charts
+- Advanced formulas (VLOOKUP, TEXT, COUNTBLANK)
+- Dashboard and filters
