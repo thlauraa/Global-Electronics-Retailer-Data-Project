@@ -2,7 +2,7 @@
 This file contains various queries related to data extraction, cleaning and processing.
 
 ## Skills and techniques
-- **Data querying and filtering** : `SELECT`, `FROM`, `WHERE`, `AS`, `LIMIT`
+- **Data querying and filtering** : `SELECT`, `FROM`, `WHERE`, `AS`, `LIMIT`, `BETWEEN`
 - **Data aggregation and grouping** : `GROUP BY`, `SUM()`, `AVG()`, `COUNT()`, `COUNT(DISTINCT)`
 - **Table joins** : `JOIN ON`
 - **Conditional logic** : `CASE WHEN`
